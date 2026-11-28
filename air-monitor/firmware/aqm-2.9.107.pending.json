@@ -1,0 +1,1 @@
+{"version": "2.9.107", "file": "aqm-2.9.107.bin", "size": 3820656, "sha256": "8180a4bee891c72c794cb1148773a1c22959d9378866b2195844038b35ab0cf5", "notes": "Old K2/K3 button code removed. BOOT button works as before: hold 3 s shuts down, snoozes alarms and air alerts.", "date": "2026-11-28"}
